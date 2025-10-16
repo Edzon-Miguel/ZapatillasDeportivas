@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Run - Zapatillas Deportivas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-lightning-charge-fill text-warning"></i>
+                VELOCITY RUN
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonio">Atleta</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#comunidad">Comunidad</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Carrusel -->
+    <section id="inicio" class="hero-section">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+            
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="carousel-image" style="background-image: url('images/hero-1.jpg');"></div>
+                    <div class="carousel-caption">
+                        <h2 class="display-4 fw-bold">Velocity X-Pro</h2>
+                        <p class="lead">Tecnología que impulsa tu siguiente récord</p>
+                        <p class="h4 text-warning">L 1,899.00</p>
+                        <button class="btn btn-warning btn-lg mt-3">Comprar Ahora</button>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="carousel-image" style="background-image: url('images/hero-2.jpg');"></div>
+                    <div class="carousel-caption">
+                        <h2 class="display-4 fw-bold">Velocity Air Max</h2>
+                        <p class="lead">La ligereza que necesitas para volar</p>
+                        <p class="h4 text-warning">L 2,299.00</p>
+                        <button class="btn btn-warning btn-lg mt-3">Comprar Ahora</button>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <div class="carousel-image" style="background-image: url('images/hero-3.jpg');"></div>
+                    <div class="carousel-caption">
+                        <h2 class="display-4 fw-bold">Velocity Trail</h2>
+                        <p class="lead">Diseñadas para los caminos más exigentes</p>
+                        <p class="h4 text-warning">L 2,499.00</p>
+                        <button class="btn btn-warning btn-lg mt-3">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Catálogo por Estilos -->
+<section id="catalogo" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold">Nuestro Catálogo</h2>
+            <p class="lead">Encuentra el par perfecto para cada momento</p>
+        </div>
+
+        <!-- Running - 15 Productos -->
+        <div class="category-section mb-5">
+            <h3 class="category-title mb-4">🏃 Running</h3>
+            <p class="text-muted mb-4">Zapatillas ligeras para correr largas distancias</p>
+            <div class="row g-4">
+                <!-- Producto 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Más Vendido</span>
+                        <img src="images/running-1.jpg" class="card-img-top" alt="Velocity Runner Pro">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Runner Pro</h5>
+                            <p class="card-text text-muted">Amortiguación reactiva para largas distancias</p>
+                            <p class="h5 text-primary">L 2,374.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/running-2.jpg" class="card-img-top" alt="Velocity Marathon">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Marathon</h5>
+                            <p class="card-text text-muted">Perfectas para competencia y velocidad</p>
+                            <p class="h5 text-primary">L 2,612.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/running-3.jpg" class="card-img-top" alt="Velocity Sprint">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Sprint</h5>
+                            <p class="card-text text-muted">Máxima velocidad en distancias cortas</p>
+                            <p class="h5 text-primary">L 2,084.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">-20%</span>
+                        <img src="images/running-4.jpg" class="card-img-top" alt="Velocity Endurance">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Endurance</h5>
+                            <p class="card-text text-muted">Comodidad extrema para entrenamientos largos</p>
+                            <p class="h5 text-primary">L 2,216.66 <small class="text-muted text-decoration-line-through">L 2,770.83</small></p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 5 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/running-5.jpg" class="card-img-top" alt="Velocity Trail Pro">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Trail Pro</h5>
+                            <p class="card-text text-muted">Agarre superior en terrenos irregulares</p>
+                            <p class="h5 text-primary">L 2,876.38</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 6 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-info position-absolute top-0 start-0 m-2">Limitado</span>
+                        <img src="images/running-6.jpg" class="card-img-top" alt="Velocity Carbon">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Carbon</h5>
+                            <p class="card-text text-muted">Placa de carbono para máxima eficiencia</p>
+                            <p class="h5 text-primary">L 4,195.82</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 7 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/running-7.jpg" class="card-img-top" alt="Velocity Cloud">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Cloud</h5>
+                            <p class="card-text text-muted">Amortiguación suave como una nube</p>
+                            <p class="h5 text-primary">L 2,487.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 8 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/running-8.jpg" class="card-img-top" alt="Velocity React">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity React</h5>
+                            <p class="card-text text-muted">Tecnología reactiva de última generación</p>
+                            <p class="h5 text-primary">L 3,145.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 9 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/running-9.jpg" class="card-img-top" alt="Velocity Ultra">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Ultra</h5>
+                            <p class="card-text text-muted">Ultra ligereza para competición</p>
+                            <p class="h5 text-primary">L 3,537.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 10 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">-15%</span>
+                        <img src="images/running-10.jpg" class="card-img-top" alt="Velocity Flex">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Flex</h5>
+                            <p class="card-text text-muted">Máxima flexibilidad natural</p>
+                            <p class="h5 text-primary">L 2,020.83 <small class="text-muted text-decoration-line-through">L 2,377.45</small></p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 11 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/running-11.jpg" class="card-img-top" alt="Velocity Airflow">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Airflow</h5>
+                            <p class="card-text text-muted">Ventilación máxima para climas cálidos</p>
+                            <p class="h5 text-primary">L 2,308.33</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 12 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Popular</span>
+                        <img src="images/running-12.jpg" class="card-img-top" alt="Velocity Stability">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Stability</h5>
+                            <p class="card-text text-muted">Control de movimiento para pronadores</p>
+                            <p class="h5 text-primary">L 2,595.83</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 13 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/running-13.jpg" class="card-img-top" alt="Velocity Cushion">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Cushion</h5>
+                            <p class="card-text text-muted">Amortiguación premium para impacto</p>
+                            <p class="h5 text-primary">L 2,962.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 14 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/running-14.jpg" class="card-img-top" alt="Velocity Speed">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Speed</h5>
+                            <p class="card-text text-muted">Diseño aerodinámico para velocidad</p>
+                            <p class="h5 text-primary">L 3,329.17</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 15 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/running-15.jpg" class="card-img-top" alt="Velocity Natural">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Natural</h5>
+                            <p class="card-text text-muted">Corre de forma natural y eficiente</p>
+                            <p class="h5 text-primary">L 2,412.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Entrenamiento - 15 Productos -->
+        <div class="category-section mb-5">
+            <h3 class="category-title mb-4">💪 Entrenamiento</h3>
+            <p class="text-muted mb-4">Diseñadas para gimnasio y sesiones mixtas</p>
+            <div class="row g-4">
+                <!-- Producto 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Más Vendido</span>
+                        <img src="images/entrenamiento-1.jpg" class="card-img-top" alt="Velocity Training Pro">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Training Pro</h5>
+                            <p class="card-text text-muted">Versátil para todo tipo de entrenamientos</p>
+                            <p class="h5 text-primary">L 2,095.83</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/entrenamiento-2.jpg" class="card-img-top" alt="Velocity CrossFit">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity CrossFit</h5>
+                            <p class="card-text text-muted">Especialmente diseñada para CrossFit</p>
+                            <p class="h5 text-primary">L 2,362.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/entrenamiento-3.jpg" class="card-img-top" alt="Velocity Lift">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Lift</h5>
+                            <p class="card-text text-muted">Estabilidad superior para levantamientos</p>
+                            <p class="h5 text-primary">L 2,229.17</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">-25%</span>
+                        <img src="images/entrenamiento-4.jpg" class="card-img-top" alt="Velocity HIIT">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity HIIT</h5>
+                            <p class="card-text text-muted">Perfecta para entrenamientos de alta intensidad</p>
+                            <p class="h5 text-primary">L 1,966.67 <small class="text-muted text-decoration-line-through">L 2,622.22</small></p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 5 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/entrenamiento-5.jpg" class="card-img-top" alt="Velocity Flex Train">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Flex Train</h5>
+                            <p class="card-text text-muted">Flexibilidad para movimientos dinámicos</p>
+                            <p class="h5 text-primary">L 1,837.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 6 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-info position-absolute top-0 start-0 m-2">Limitado</span>
+                        <img src="images/entrenamiento-6.jpg" class="card-img-top" alt="Velocity Power">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Power</h5>
+                            <p class="card-text text-muted">Máxima potencia en cada movimiento</p>
+                            <p class="h5 text-primary">L 2,487.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 7 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/entrenamiento-7.jpg" class="card-img-top" alt="Velocity Agility">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Agility</h5>
+                            <p class="card-text text-muted">Mejora tu agilidad y velocidad de reacción</p>
+                            <p class="h5 text-primary">L 2,150.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 8 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/entrenamiento-8.jpg" class="card-img-top" alt="Velocity Metcon">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Metcon</h5>
+                            <p class="card-text text-muted">Durabilidad para entrenamientos intensos</p>
+                            <p class="h5 text-primary">L 2,308.33</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 9 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/entrenamiento-9.jpg" class="card-img-top" alt="Velocity Circuit">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Circuit</h5>
+                            <p class="card-text text-muted">Versátil para circuitos de entrenamiento</p>
+                            <p class="h5 text-primary">L 1,912.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 10 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">-30%</span>
+                        <img src="images/entrenamiento-10.jpg" class="card-img-top" alt="Velocity Strength">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Strength</h5>
+                            <p class="card-text text-muted">Estabilidad para entrenamiento de fuerza</p>
+                            <p class="h5 text-primary">L 1,837.50 <small class="text-muted text-decoration-line-through">L 2,625.00</small></p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 11 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/entrenamiento-11.jpg" class="card-img-top" alt="Velocity Cardio">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Cardio</h5>
+                            <p class="card-text text-muted">Comodidad para sesiones largas de cardio</p>
+                            <p class="h5 text-primary">L 2,020.83</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 12 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Popular</span>
+                        <img src="images/entrenamiento-12.jpg" class="card-img-top" alt="Velocity Nano">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Nano</h5>
+                            <p class="card-text text-muted">Diseño minimalista para máximo rendimiento</p>
+                            <p class="h5 text-primary">L 2,362.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 13 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/entrenamiento-13.jpg" class="card-img-top" alt="Velocity Flex 2.0">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Flex 2.0</h5>
+                            <p class="card-text text-muted">Segunda generación con mejor flexibilidad</p>
+                            <p class="h5 text-primary">L 2,175.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 14 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/entrenamiento-14.jpg" class="card-img-top" alt="Velocity Training Air">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Training Air</h5>
+                            <p class="card-text text-muted">Tecnología Air para mayor comodidad</p>
+                            <p class="h5 text-primary">L 2,412.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 15 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/entrenamiento-15.jpg" class="card-img-top" alt="Velocity All Day">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity All Day</h5>
+                            <p class="card-text text-muted">Comodidad para entrenamientos prolongados</p>
+                            <p class="h5 text-primary">L 2,070.83</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lifestyle - 15 Productos -->
+        <div class="category-section mb-5">
+            <h3 class="category-title mb-4">👟 Lifestyle</h3>
+            <p class="text-muted mb-4">Estilo urbano con comodidad deportiva</p>
+            <div class="row g-4">
+                <!-- Producto 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Más Vendido</span>
+                        <img src="images/lifestyle-1.jpg" class="card-img-top" alt="Velocity Urban">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Urban</h5>
+                            <p class="card-text text-muted">Estilo urbano con comodidad todo el día</p>
+                            <p class="h5 text-primary">L 1,837.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/lifestyle-2.jpg" class="card-img-top" alt="Velocity Street">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Street</h5>
+                            <p class="card-text text-muted">Diseño streetwear con tecnología deportiva</p>
+                            <p class="h5 text-primary">L 1,966.67</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/lifestyle-3.jpg" class="card-img-top" alt="Velocity Classic">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Classic</h5>
+                            <p class="card-text text-muted">Diseño atemporal con comodidad moderna</p>
+                            <p class="h5 text-primary">L 1,704.17</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">-20%</span>
+                        <img src="images/lifestyle-4.jpg" class="card-img-top" alt="Velocity Retro">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Retro</h5>
+                            <p class="card-text text-muted">Estilo retro con tecnología actual</p>
+                            <p class="h5 text-primary">L 1,575.00 <small class="text-muted text-decoration-line-through">L 1,968.75</small></p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 5 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/lifestyle-5.jpg" class="card-img-top" alt="Velocity Modern">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Modern</h5>
+                            <p class="card-text text-muted">Diseño contemporáneo y minimalista</p>
+                            <p class="h5 text-primary">L 1,887.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 6 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-info position-absolute top-0 start-0 m-2">Limitado</span>
+                        <img src="images/lifestyle-6.jpg" class="card-img-top" alt="Velocity Premium">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Premium</h5>
+                            <p class="card-text text-muted">Materiales premium y construcción artesanal</p>
+                            <p class="h5 text-primary">L 3,145.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 7 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/lifestyle-7.jpg" class="card-img-top" alt="Velocity Comfort">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Comfort</h5>
+                            <p class="card-text text-muted">Máxima comodidad para uso diario</p>
+                            <p class="h5 text-primary">L 1,758.33</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 8 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/lifestyle-8.jpg" class="card-img-top" alt="Velocity Slip-On">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Slip-On</h5>
+                            <p class="card-text text-muted">Práctico diseño slip-on sin cordones</p>
+                            <p class="h5 text-primary">L 1,837.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 9 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/lifestyle-9.jpg" class="card-img-top" alt="Velocity Canvas">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Canvas</h5>
+                            <p class="card-text text-muted">Estilo casual en lona resistente</p>
+                            <p class="h5 text-primary">L 1,445.83</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 10 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">-15%</span>
+                        <img src="images/lifestyle-10.jpg" class="card-img-top" alt="Velocity Leather">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Leather</h5>
+                            <p class="card-text text-muted">Elegante diseño en cuero genuino</p>
+                            <p class="h5 text-primary">L 2,229.17 <small class="text-muted text-decoration-line-through">L 2,622.55</small></p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 11 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/lifestyle-11.jpg" class="card-img-top" alt="Velocity Knit">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Knit</h5>
+                            <p class="card-text text-muted">Tejido transpirable y flexible</p>
+                            <p class="h5 text-primary">L 1,912.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 12 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Popular</span>
+                        <img src="images/lifestyle-12.jpg" class="card-img-top" alt="Velocity High Top">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity High Top</h5>
+                            <p class="card-text text-muted">Estilo high-top urbano con soporte extra</p>
+                            <p class="h5 text-primary">L 2,095.83</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 13 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/lifestyle-13.jpg" class="card-img-top" alt="Velocity Low Top">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Low Top</h5>
+                            <p class="card-text text-muted">Diseño low-top versátil y cómodo</p>
+                            <p class="h5 text-primary">L 1,783.33</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 14 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/lifestyle-14.jpg" class="card-img-top" alt="Velocity Color">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Color</h5>
+                            <p class="card-text text-muted">Colores vibrantes para destacar</p>
+                            <p class="h5 text-primary">L 1,837.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 15 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/lifestyle-15.jpg" class="card-img-top" alt="Velocity Essential">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Essential</h5>
+                            <p class="card-text text-muted">Básico imprescindible en tu colección</p>
+                            <p class="h5 text-primary">L 1,575.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Edición Especial - 15 Productos -->
+        <div class="category-section">
+            <h3 class="category-title mb-4">⭐ Edición Especial</h3>
+            <p class="text-muted mb-4">Modelos limitados y colaboraciones exclusivas</p>
+            <div class="row g-4">
+                <!-- Producto 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">Edición Limitada</span>
+                        <img src="images/especial-1.jpg" class="card-img-top" alt="Velocity X-Pro Limited">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity X-Pro Limited</h5>
+                            <p class="card-text text-muted">Edición especial atleta olímpico Camila Torres</p>
+                            <p class="h5 text-primary">L 3,937.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Agotándose</span>
+                        <img src="images/especial-2.jpg" class="card-img-top" alt="Velocity Olympic Gold">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Olympic Gold</h5>
+                            <p class="card-text text-muted">Edición conmemorativa medalla de oro</p>
+                            <p class="h5 text-primary">L 4,725.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-info position-absolute top-0 start-0 m-2">Coleccionista</span>
+                        <img src="images/especial-3.jpg" class="card-img-top" alt="Velocity Anniversary">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Anniversary</h5>
+                            <p class="card-text text-muted">10mo aniversario - Edición numerada</p>
+                            <p class="h5 text-primary">L 5,250.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/especial-4.jpg" class="card-img-top" alt="Velocity Carbon Elite">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Carbon Elite</h5>
+                            <p class="card-text text-muted">Placa de carbono completa - Solo 500 unidades</p>
+                            <p class="h5 text-primary">L 6,037.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 5 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">Exclusivo</span>
+                        <img src="images/especial-5.jpg" class="card-img-top" alt="Velocity Artist Collab">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Artist Collab</h5>
+                            <p class="card-text text-muted">Colaboración con artista urbano reconocido</p>
+                            <p class="h5 text-primary">L 4,200.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 6 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Últimas Unidades</span>
+                        <img src="images/especial-6.jpg" class="card-img-top" alt="Velocity Night Glow">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Night Glow</h5>
+                            <p class="card-text text-muted">Tecnología glow-in-the-dark - Edición nocturna</p>
+                            <p class="h5 text-primary">L 3,675.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 7 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-info position-absolute top-0 start-0 m-2">Premium</span>
+                        <img src="images/especial-7.jpg" class="card-img-top" alt="Velocity Titanium">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Titanium</h5>
+                            <p class="card-text text-muted">Elementos en titanio - Solo 200 pares</p>
+                            <p class="h5 text-primary">L 7,875.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 8 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/especial-8.jpg" class="card-img-top" alt="Velocity City Edition">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity City Edition</h5>
+                            <p class="card-text text-muted">Edición especial ciudades del mundo</p>
+                            <p class="h5 text-primary">L 4,462.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 9 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">Rareza</span>
+                        <img src="images/especial-9.jpg" class="card-img-top" alt="Velocity Vintage">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Vintage</h5>
+                            <p class="card-text text-muted">Reedición del primer modelo 2014</p>
+                            <p class="h5 text-primary">L 4,987.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 10 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Exclusivo</span>
+                        <img src="images/especial-10.jpg" class="card-img-top" alt="Velocity Champion">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Champion</h5>
+                            <p class="card-text text-muted">Edición campeones mundiales de atletismo</p>
+                            <p class="h5 text-primary">L 5,775.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 11 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-info position-absolute top-0 start-0 m-2">Ultra Limitado</span>
+                        <img src="images/especial-11.jpg" class="card-img-top" alt="Velocity Diamond">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Diamond</h5>
+                            <p class="card-text text-muted">Incrustaciones de cristal - Solo 50 pares</p>
+                            <p class="h5 text-primary">L 10,500.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 12 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                        <img src="images/especial-12.jpg" class="card-img-top" alt="Velocity Future">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Future</h5>
+                            <p class="card-text text-muted">Concepto del futuro - Diseño vanguardista</p>
+                            <p class="h5 text-primary">L 4,725.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 13 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-warning position-absolute top-0 start-0 m-2">Heritage</span>
+                        <img src="images/especial-13.jpg" class="card-img-top" alt="Velocity Legacy">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Legacy</h5>
+                            <p class="card-text text-muted">Homenaje a los fundadores de la marca</p>
+                            <p class="h5 text-primary">L 4,200.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 14 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">Final Edition</span>
+                        <img src="images/especial-14.jpg" class="card-img-top" alt="Velocity Final Chapter">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Final Chapter</h5>
+                            <p class="card-text text-muted">Última edición de la serie especial 2024</p>
+                            <p class="h5 text-primary">L 6,562.50</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 15 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <span class="badge bg-info position-absolute top-0 start-0 m-2">Mythical</span>
+                        <img src="images/especial-15.jpg" class="card-img-top" alt="Velocity Myth">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Myth</h5>
+                            <p class="card-text text-muted">La leyenda hecha zapatilla - Solo 100 unidades</p>
+                            <p class="h5 text-primary">L 7,350.00</p>
+                            <button class="btn btn-outline-primary w-100 mt-2">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        
+        </div>
+    </div>
+</section>
+
+    <!-- Testimonio Atleta Olímpico -->
+    <section id="testimonio" class="py-5 athlete-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="images/atleta-camila.jpg" class="img-fluid rounded shadow" alt="Camila Torres - Atleta Olímpica">
+                </div>
+                <div class="col-lg-6">
+                    <div class="athlete-testimonial">
+                        <h3 class="display-6 fw-bold text-white">Camila Torres</h3>
+                        <p class="lead text-light">Campeona Olímpica 800m</p>
+                        <blockquote class="blockquote text-light fs-5">
+                            <i class="bi bi-quote text-warning fs-1"></i>
+                            "Desde que uso las Velocity X-Pro, siento que vuelo en cada zancada. Comodidad, ligereza y potencia en un solo paso."
+                        </blockquote>
+                        <a href="https://www.sportline.com.hn/" 
+                            target="_blank" 
+                            rel="noopener noreferrer nofollow"
+                            class="btn btn-warning btn-lg mt-3"
+                            title="Visitar Sportline.com">
+                            Descubre la Edición Especial Velocity X-Pro
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Final - Confianza y Comunidad -->
+    <section id="comunidad" class="py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-12 mb-4">
+                    <div class="confidence-banner p-4 bg-primary text-white rounded">
+                        <h4 class="mb-3">Únete a los más de 10,000 corredores que confían en Velocity</h4>
+                        
+                        <!-- Redes Sociales -->
+                        <div class="social-buttons mb-4">
+                            <a href="https://www.instagram.com" target="_blank" class="btn btn-light btn-sm mx-1">
+                                  <i class="bi bi-instagram"></i> Instagram
+                             </a>
+                            <a href="https://www.tiktok.com" target="_blank" class="btn btn-light btn-sm mx-1">
+                                 <i class="bi bi-tiktok"></i> TikTok
+                            </a>
+                            <a href="https://www.youtube.com" target="_blank" class="btn btn-light btn-sm mx-1">
+                                 <i class="bi bi-youtube"></i> YouTube
+                            </a>
+                        </div>
+
+                        <!-- Newsletter -->
+                        <div class="newsletter">
+                            <p class="mb-3">"Recibe lanzamientos exclusivos y promociones de primera línea."</p>
+                            <div class="row justify-content-center">
+                                <div class="col-md-6">
+                                    <div class="input-group">
+                                        <input type="email" class="form-control" placeholder="Tu correo electrónico">
+                                        <button class="btn btn-warning" type="button">Suscribirse</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2024 Velocity Run. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
